@@ -1,0 +1,50 @@
+id,nama,sks,dosen,rombel,kuota
+mk01,Aljabar Linear Matriks,3,"Felicia Sylviana, S.T., M.M.",TI-1A,48 
+mk02,Aljabar Linear Matriks,3,"Enny Dwi Oktaviani, S.Kom., M.Kom.",TI-1B,51
+mk03,Metodologi Penelitian,3,"Felicia Sylviana, S.T., M.M.",TI-5A,45
+mk04,Metodologi Penelitian,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.",TI-5B,45
+mk05,Analisis dan Desain Perangkat Lunak,3,"Ressa Priskila, S.T., M.T.",TI-5A,45
+mk06,Analisis dan Desain Perangkat Lunak,3,"Deddy Ronaldo, S.T., M.T.",TI-5B,41
+mk07,Logika Diskrit,3,"Widiatry, S.T., M.T.",TI-1A,52
+mk08,Logika Diskrit,3,"Efrans Christian, S.T., M.T.",TI-1B,51
+mk09,Arsitektur dan Organisasi Komputer,3,"Drs. Jadiaman Parhusip, M. Kom.",TI-1A,48
+mk10,Arsitektur dan Organisasi Komputer,3,"Rony Teguh, S.Kom., M.T., Ph.D.",TI-1B,49
+mk11,Keamanan Data dan Informasi,3,"Agus Sehatman Saragih, S.T., M.Eng.",TI-5A,9
+mk12,Keamanan Data dan Informasi,3,"Septian Geges, S.Kom., M.Kom.",TI-5B,7
+mk13,Pemrograman Berorientasi Objek,3,"Widiatry, S.T., M.T.",TI-3A,47
+mk14,Pemrograman Berorientasi Objek,3,"Efrans Christian, S.T., M.T.",TI-3B,47
+mk15,Pengolahan Citra Digital,3,"Deddy Ronaldo, S.T., M.T.",TI-5A,48
+mk16,Pengolahan Citra Digital,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",TI-5B,45
+mk17,Algoritma dan Pemrograman I,3,"Widiatry, S.T., M.T.",TI-1A,49
+mk18,Algoritma dan Pemrograman I,3,"Abertun Sagit Sahay, S.T., M.Eng.",TI-1B,49
+mk19,Penjaminan Mutu Perangkat Lunak,3,"Deddy Ronaldo, S.T., M.T.",TI-7,79
+mk20,Pengantar Teknik Informatika,3,"Felicia Sylviana, S.T., M.M.",TI-1A,49
+mk21,Pengantar Teknik Informatika,3,"Drs. Jadiaman Parhusip, M. Kom.",TI-1B,50
+mk22,Interaksi Manusia dan Komputer,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.",TI-3A,47
+mk23,Interaksi Manusia dan Komputer,3,"Licantik, S.Kom., M.Kom.",TI-3B,47
+mk24,Requirement Engineering,3,"Ressa Priskila, S.T., M.T.",TI-7,116
+mk25,Sistem Digital,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",TI-1A,49
+mk26,Sistem Digital,3,"Septian Geges, S.Kom., M.Kom.",TI-1B,50
+mk27,Kompleksitas Algoritma,3,"Agus Sehatman Saragih, S.T., M.Eng.",TI-3A,49
+mk28,Kompleksitas Algoritma,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",TI-3B,48
+mk29,Jaringan Syaraf Tiruan,3,"Septian Geges, S.Kom., M.Kom.",TI-5A,44
+mk30,Jaringan Syaraf Tiruan,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",TI-5B,43
+mk31,Administrasi Basis Data,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.",TI-7,35
+mk32,Kecerdasan Buatan,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",TI-3A,47
+mk33,Kecerdasan Buatan,3,"Rony Teguh, S.Kom., M.T., Ph.D.",TI-3B,47
+mk34,Pancasila,2,"Dody Ariyantho Kusma Wijaya, S.Hut., M.Si.",TI-5,62
+mk35,Bahasa Inggris,2,"Muhammad Rezeki, S.Pd.I., M.Pd",TI-3,91
+mk36,Kalkulus I,2,"Abertun Sagit Sahay, S.T., M.Eng.",TI-1,101
+mk37,Data Mining,3,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",TI-5A,46
+mk38,Data Mining,3,"Efrans Christian, S.T., M.T.",TI-5B,45
+mk39,Visualisasi Data,3,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",TI-7,33
+mk40,Jaringan Komputer,3,"Agus Sehatman Saragih, S.T., M.Eng.",TI-3A,47
+mk41,Jaringan Komputer,3,"Septian Geges, S.Kom., M.Kom.",TI-3B,47
+mk42,Basis Data I,3,"Devi Karolita, S.Kom., M.Kom., Ph.D.",TI-3A,48
+mk43,Basis Data I,3,"Efrans Christian, S.T., M.T.",TI-3B,47
+mk44,Deep Learning,3,"Novera Kristianti, S.T., M.T.",TI-7,38
+mk45,Agama Kristen,2,"Suryadi, S.Th., M.Pd.",TI-3,50
+mk46,Agama Hindu/Kaharingan,2,"Dr. Dhanu Pitoyo, M.Si.",TI-3,1
+mk47,Agama Katolik,2,"Dr. Yosep, S.Hut., M.Si.",TI-3,6
+mk48,Agama Islam,2,"Dr. Syamhudian Noor, S.H.I., M.Ag.",TI-3,32
+mk49,Algoritma Genetik,3,"Novera Kristianti, S.T., M.T.",TI-7,74
