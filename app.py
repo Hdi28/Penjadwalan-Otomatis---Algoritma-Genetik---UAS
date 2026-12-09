@@ -57,11 +57,16 @@ cx_prob = st.sidebar.slider("Probabilitas Crossover", 0.1, 1.0, 0.8, 0.05)
 mut_prob = st.sidebar.slider("Probabilitas Mutasi", 0.01, 0.3, 0.1, 0.01)
 
 DEFAULT_ROOMS = [
-    {"nama": "FT6", "kapasitas": 50},
-    {"nama": "FT7", "kapasitas": 50},
-    {"nama": "FT8", "kapasitas": 50},
+    {"nama": "FT3", "kapasitas": 50},
+    {"nama": "FT4", "kapasitas": 50},
+    {"nama": "FT5", "kapasitas": 60},
+    {"nama": "FT6", "kapasitas": 60},
+    {"nama": "FT7", "kapasitas": 60},
+    {"nama": "FT8", "kapasitas": 70},
     {"nama": "FT9", "kapasitas": 90},
-    {"nama": "audit", "kapasitas": 120},
+    {"nama": "GKTA-LT4", "kapasitas": 60},
+    {"nama": "GKTA-LT5", "kapasitas": 60},
+    {"nama": "Audit", "kapasitas": 120},
 ]
 
 DEFAULT_SLOTS = [
